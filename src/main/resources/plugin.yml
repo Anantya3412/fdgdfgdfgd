@@ -1,0 +1,14 @@
+name: RecXMcRituals
+version: 1.0.0
+main: com.recxmc.rituals.RecXMcRituals
+api-version: '1.21'
+author: RecXMc
+softdepend: [AltarSMP, AltarPedestial]
+commands:
+  recxmc:
+    description: RecXMc rituals, weapon recipes, and bounties
+    usage: /recxmc <ritual|set|bounty|recipes>
+permissions:
+  recxmc.admin:
+    description: Manage RecXMc weapon rituals and recipes
+    default: op

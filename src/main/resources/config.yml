@@ -1,0 +1,65 @@
+ritual:
+  duration-seconds: 60
+  bossbar-title: '&b&l{weapon} &7| &f{time} &8| &eWorld: &f{world} &7({x}, {y}, {z})'
+  particle: END_ROD
+  particle-count: 18
+  particle-radius: 1.5
+  one-active-ritual-per-world: false
+  # Ritual bossbars are global and visible to all online players in every dimension.
+  bossbar-view-distance: 100 # retained for compatibility; no longer limits visibility
+  # Add weapon IDs here to disable their crafting/rituals.
+  # Example: [hyperion, bloodlust]
+  disabled-weapons: []
+# Keys are the exact internal IDs accepted by Altar /giveweapon. Values are display names only.
+weapons:
+  bloodlust: Bloodlust
+  bone_blade: Bone Blade
+  frost_scythe: Frost Scythe
+  hyperion: Hyperion
+  nightpiercer: Nightpiercer
+  shadow_blade: Shadow Blade
+  windweaver: Windweaver
+  knightfall: Knightfall
+  echo: Echo
+  wither_symbiote: Wither Symbiote
+  omen: Omen
+  tidebreaker: Tidebreaker
+  ancient_blade: Ancient Blade
+
+# Bounty settings. The timer is shared by all new bounties.
+bounty:
+  duration-seconds: 1800 # 30 minutes; change this value as needed
+  bossbar-title: '&c&lBOUNTY: &f{player} &8| &b{weapon} &8| &f{time} &8| &eWorld: &f{world} &7({x}, {y}, {z})'
+
+# Per-weapon display colours used by the ritual label and recipe GUIs.
+weapon-name-colors:
+  bloodlust: '&c&l'
+  bone_blade: '&f&l'
+  frost_scythe: '&b&l'
+  hyperion: '&6&l'
+  nightpiercer: '&5&l'
+  shadow_blade: '&8&l'
+  windweaver: '&a&l'
+  knightfall: '&e&l'
+  echo: '&d&l'
+  wither_symbiote: '&5&l'
+  omen: '&4&l'
+  tidebreaker: '&3&l'
+  ancient_blade: '&6&l'
+
+# Fallback icons keep every weapon visible in the recipe GUIs before its
+# original Altar item has been captured by the first ritual.
+weapon-icon-materials:
+  bloodlust: NETHERITE_SWORD
+  bone_blade: BONE
+  frost_scythe: DIAMOND_HOE
+  hyperion: NETHERITE_SWORD
+  nightpiercer: DIAMOND_SWORD
+  shadow_blade: NETHERITE_SWORD
+  windweaver: IRON_SWORD
+  knightfall: GOLDEN_SWORD
+  echo: AMETHYST_SHARD
+  wither_symbiote: WITHER_SKELETON_SKULL
+  omen: NETHERITE_AXE
+  tidebreaker: TRIDENT
+  ancient_blade: DIAMOND_SWORD
